@@ -116,10 +116,28 @@ export const MEMBERS: Member[] = [
     nickname: 'Naomii',
     slogan: '',
     specializations: ['Network', 'Blockchain'],
-    joinedYear: '2025',
+    joinedYear: '2026',
     avatarUrl: '/image/avatar-naomii.png',
     socials: [
       { label: 'GitHub', platform: 'github', url: 'https://github.com/kakonoomoidee' },
     ]
+  },
+    {
+    id: 11,
+    nickname: 'Aria',
+    slogan: 'Lilly, Josei, Sweetie',
+    specializations: ['Web'],
+    joinedYear: '2026',
+    avatarUrl: '/image/aria.jpg',
+    socials: []
+  },
+      {
+    id: 12,
+    nickname: '1awLiet',
+    slogan: 'The little things are infinitely the most important.',
+    specializations: ['Misc'],
+    joinedYear: '2026',
+    avatarUrl: '/image/lawliet.jpg',
+    socials: []
   }
 ];
