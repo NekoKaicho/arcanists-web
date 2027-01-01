@@ -124,11 +124,11 @@ export const MEMBERS: Member[] = [
   },
     {
     id: 11,
-    nickname: 'Aria',
-    slogan: 'Lilly, Josei, Sweetie',
+    nickname: 'Yury',
+    slogan: 'Lilly, Honey, Sweety',
     specializations: ['Web'],
     joinedYear: '2026',
-    avatarUrl: '/image/aria.jpg',
+    avatarUrl: '/image/Yury.jpg',
     socials: []
   },
       {
